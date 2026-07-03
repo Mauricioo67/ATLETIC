@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/release/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+google-services.json
+firebase_debug.log
+documento/
+explicacion.md
+AGENTS.md

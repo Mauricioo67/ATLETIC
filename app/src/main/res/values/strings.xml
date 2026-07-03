@@ -1,0 +1,142 @@
+<resources>
+    <!-- 📌 EXISTENTES -->
+    <string name="app_name">ATLETIC</string>
+    <string name="agregar">Agregar</string>
+    <string name="atletas">Atletas</string>
+    <string name="planes">Planes de Entrenamiento</string>
+    <string name="sesiones">Sesiones</string>
+    <string name="marcas">Marcas</string>
+    <string name="observaciones">Observaciones</string>
+    <string name="nuevo_atleta">Nuevo Atleta</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="nombre">Nombre</string>
+    <string name="apellido">Apellido</string>
+    <string name="fecha_nacimiento">Fecha de Nacimiento</string>
+    <string name="seleccionar_categoria">Categoría</string>
+    <string name="seleccionar_nivel">Nivel</string>
+
+    <!-- 🔐 LOGIN / REGISTRO -->
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="email">Correo electrónico</string>
+    <string name="telefono">Teléfono</string>
+    <string name="password">Contraseña</string>
+    <string name="confirmar_password">Confirmar contraseña</string>
+    <string name="no_tienes_cuenta">¿No tienes cuenta? Regístrate</string>
+
+    <!-- 👤 ENTRENADOR DASHBOARD -->
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="gestion">Gestión</string>
+    <string name="saludo_entrenador">Hola, %s</string>
+    <string name="saludo_atleta">Hola, %s</string>
+
+    <!-- 🏃 ATLETA HOME -->
+    <string name="mi_progreso">Mi Progreso</string>
+
+    <!-- 👤 ATLETA PERFIL -->
+    <string name="mi_perfil">Mi Perfil</string>
+    <string name="datos_personales">Datos personales</string>
+    <string name="contacto">Contacto</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+    <string name="cambiar_password">Cambiar contraseña</string>
+    <string name="password_reset_enviado">Correo de restablecimiento enviado</string>
+
+    <!-- ✏️ ATLETA FORM (coach) -->
+    <string name="editar_atleta">Editar Atleta</string>
+    <string name="password_atleta">Contraseña (para el atleta)</string>
+    <string name="activo">Activo</string>
+    <string name="inactivo">Inactivo</string>
+    <string name="cuenta_creada">Cuenta creada exitosamente</string>
+
+    <!-- ⚠️ VALIDACIÓN / ERRORES -->
+    <string name="completa_campos">Completa todos los campos</string>
+    <string name="password_no_coinciden">Las contraseñas no coinciden</string>
+    <string name="registro_exitoso">Registro exitoso</string>
+
+    <!-- ✅ ATLETA FORM VALIDATION -->
+    <string name="completa_nombre_apellido_fecha">Completa nombre, apellido y fecha</string>
+    <string name="email_password_requeridos">Email y contraseña requeridos</string>
+    <string name="atleta_actualizado">Atleta actualizado</string>
+    <string name="no_hay_correo_asociado">No hay correo asociado</string>
+    <string name="error_actualizar_email">Error al actualizar email</string>
+
+    <!-- ✅ TOAST CRUD -->
+    <string name="plan_actualizado">Plan actualizado</string>
+    <string name="plan_creado">Plan creado</string>
+    <string name="sesion_actualizada">Sesión actualizada</string>
+    <string name="sesion_creada">Sesión creada</string>
+    <string name="marca_actualizada">Marca actualizada</string>
+    <string name="marca_creada">Marca creada</string>
+    <string name="observacion_actualizada">Observación actualizada</string>
+    <string name="observacion_creada">Observación creada</string>
+
+    <!-- ℹ️ ATLETA DETALLE -->
+    <string name="estado">Estado</string>
+    <string name="editar_datos">Editar datos personales</string>
+    <string name="acceso_rapido">Acceso rápido</string>
+
+    <!-- 👤 ENTRENADOR INFO -->
+    <string name="mi_entrenador">Mi entrenador: %s</string>
+    <string name="entrenador_a_cargo">Entrenador a cargo: %s</string>
+    <string name="estadisticas">Estadísticas</string>
+
+    <!-- ⏱️ CRONÓMETRO -->
+    <string name="cronometro">Cronómetro</string>
+    <string name="iniciar">Iniciar</string>
+    <string name="pausar">Pausar</string>
+    <string name="continuar">Continuar</string>
+    <string name="reiniciar">Reiniciar</string>
+    <string name="guardar_marca">Guardar marca</string>
+
+    <!-- 🎨 LOGIN / REGISTRO HEADERS -->
+    <string name="app_subtitle">Seguimiento deportivo para atletas</string>
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="ya_tienes_cuenta">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- 🗂️ HARDCODED TEXT EXTERNALIZED -->
+    <string name="no_hay_datos">No hay datos</string>
+    <string name="formato_tiempo_inicial">00:00.00</string>
+    <string name="cero">0</string>
+    <string name="obtener_ubicacion">Obtener ubicación actual</string>
+
+    <!-- 💡 HINTS -->
+    <string name="hint_prueba">Prueba (ej: 100m)</string>
+    <string name="hint_marca">Marca (ej: 10.5s)</string>
+    <string name="hint_fecha">Fecha</string>
+    <string name="hint_direccion_lugar">Dirección / Lugar</string>
+    <string name="hint_notas">Notas</string>
+    <string name="hint_aspecto_tecnico">Aspecto técnico</string>
+    <string name="hint_observacion">Observación</string>
+    <string name="hint_recomendacion">Recomendación</string>
+    <string name="hint_nombre_plan">Nombre del plan</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="hint_fecha_inicio">Fecha inicio</string>
+    <string name="hint_fecha_fin">Fecha fin</string>
+    <string name="hint_duracion">Duración (minutos)</string>
+
+    <!-- 🏥 SALUD Y LESIONES -->
+    <string name="salud">Salud</string>
+    <string name="lesiones">Lesiones</string>
+    <string name="editar_lesion">Editar Lesión</string>
+    <string name="lesion_creada">Lesión registrada</string>
+    <string name="lesion_actualizada">Lesión actualizada</string>
+    <string name="datos_salud">Datos de salud</string>
+    <string name="peso">Peso (kg)</string>
+    <string name="altura">Altura (cm)</string>
+    <string name="frecuencia_cardiaca">Frecuencia cardíaca (lpm)</string>
+    <string name="observaciones_medicas">Observaciones médicas</string>
+    <string name="alergias">Alergias</string>
+    <string name="tipo_lesion">Tipo de lesión</string>
+    <string name="descripcion_lesion">Descripción</string>
+    <string name="fecha_lesion">Fecha de lesión</string>
+    <string name="fecha_recuperacion">Fecha de recuperación</string>
+    <string name="zona_corporal">Zona corporal</string>
+    <string name="notas_lesion">Notas</string>
+    <string name="seleccionar_gravedad">Gravedad</string>
+    <string name="seleccionar_estado_lesion">Estado</string>
+    <string name="detalle_lesion">Detalle de lesión</string>
+    <!-- ⚠️ DISCLAIMERS SALUD -->
+    <string name="salud_disclaimer_referencia">Datos de referencia. No reemplaza evaluación médica profesional.</string>
+    <string name="salud_disclaimer_fc">Ingrese desde pulsómetro o reloj deportivo</string>
+    <string name="salud_fuera_rango">Valor fuera de rango típico deportivo. Consulte a un profesional.</string>
+</resources>

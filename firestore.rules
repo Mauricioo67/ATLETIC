@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Entrenadores — solo el propio entrenador
+    match /entrenadores/{entrenadorId} {
+      allow read, write: if request.auth != null && request.auth.uid == entrenadorId;
+    }
+
+    // Atletas — el entrenador asignado y el propio atleta
+    match /atletas/{atletaId} {
+      allow read: if request.auth != null &&
+        (request.auth.uid == resource.data.entrenadorId || request.auth.uid == atletaId);
+      allow create: if request.auth != null &&
+        request.auth.uid == request.resource.data.entrenadorId;
+      allow update, delete: if request.auth != null &&
+        request.auth.uid == resource.data.entrenadorId;
+    }
+
+    // Planes, Sesiones, Marcas, Observaciones — filtro por entrenadorId
+    match /planes/{docId} {
+      allow read: if request.auth != null &&
+        (request.auth.uid == resource.data.entrenadorId || request.auth.uid == resource.data.atletaId);
+      allow write: if request.auth != null && request.auth.uid == resource.data.entrenadorId;
+    }
+    match /sesiones/{docId} {
+      allow read: if request.auth != null &&
+        (request.auth.uid == resource.data.entrenadorId || request.auth.uid == resource.data.atletaId);
+      allow write: if request.auth != null && request.auth.uid == resource.data.entrenadorId;
+    }
+    match /marcas/{docId} {
+      allow read: if request.auth != null &&
+        (request.auth.uid == resource.data.entrenadorId || request.auth.uid == resource.data.atletaId);
+      allow write: if request.auth != null && request.auth.uid == resource.data.entrenadorId;
+    }
+    match /observaciones/{docId} {
+      allow read: if request.auth != null &&
+        (request.auth.uid == resource.data.entrenadorId || request.auth.uid == resource.data.atletaId);
+      allow write: if request.auth != null && request.auth.uid == resource.data.entrenadorId;
+    }
+
+    // Lesiones — datos sensibles de salud
+    match /lesiones/{docId} {
+      allow read: if request.auth != null &&
+        (request.auth.uid == resource.data.entrenadorId || request.auth.uid == resource.data.atletaId);
+      allow write: if request.auth != null && request.auth.uid == resource.data.entrenadorId;
+    }
+  }
+}
